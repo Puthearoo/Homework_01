@@ -63,7 +63,9 @@ Screenshots will be added after completing the data analysis.
 
 The tools and technologies used for this project will be listed here.
 
-- Microsoft Excel (Data Organization and Analysis)
+
+- **Microsoft Excel** – Data collection, organization, cleaning, and preparation.
+- **Microsoft Power BI** – Data analysis, data visualization, and interactive dashboard creation.
 - Additional tools will be added if used.
 
 ## Setup
