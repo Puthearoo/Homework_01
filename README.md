@@ -1,5 +1,3 @@
-# University Website System Analysis
-
 ## Project Title
 **University Website System Analysis**
 
